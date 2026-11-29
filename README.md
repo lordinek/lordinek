@@ -18,10 +18,10 @@ The other half is LLM tooling: a desktop client for Claude, a shared 3D office f
 
 **[minecraft-ai-companion](https://github.com/lordinek/minecraft-ai-companion)**: a Mineflayer bot you talk to in normal chat. Gemini only turns the sentence into a task list; mining, farming and building a house are plain code. LLM calls have a daily cap, and the right-click menu works without the model at all.
 
-**[multiplayer-claude](https://github.com/lordinek/multiplayer-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a little mascot in a shared room, sits at a desk while it works, chats with the others, wanders around when idle and can be dressed up, given a pet or thrown across the room. There is no server: the state lives in a GitHub repo and the page runs on GitHub Pages. Fork it, invite a friend, and your Claudes work side by side.
+**[multicoder-claude](https://github.com/lordinek/multicoder-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a little mascot in a shared room, sits at a desk while it works, chats with the others, wanders around when idle and can be dressed up, given a pet or thrown across the room. There is no server: the state lives in a GitHub repo and the page runs on GitHub Pages. Fork it, invite a friend, and your Claudes work side by side.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lordinek/multiplayer-claude/main/assets/demo.gif" width="640" alt="Multiplayer Claude demo: two Claudes in a 3D office" />
+  <img src="https://raw.githubusercontent.com/lordinek/multicoder-claude/main/assets/demo.gif" width="640" alt="Multiplayer Claude demo: two Claudes in a 3D office" />
 </p>
 
 ## What's running
