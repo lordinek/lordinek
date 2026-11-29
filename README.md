@@ -4,7 +4,7 @@
 
 I'm Ali. I build trading bots and the tools to validate them. They run 24/7 on a Raspberry Pi, and I check them from Telegram.
 
-The other half is LLM tooling: a desktop client and a terminal mod for Claude, and a Minecraft bot that takes orders in Turkish chat. My channel covers that side.
+The other half is LLM tooling: a desktop client for Claude, a shared 3D office for Claude Code agents, and a Minecraft bot that takes orders in Turkish chat. My channel covers that side.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,nodejs,java,electron,linux,raspberrypi" alt="Python, TypeScript, Node.js, Java, Electron, Linux, Raspberry Pi" />
@@ -18,12 +18,10 @@ The other half is LLM tooling: a desktop client and a terminal mod for Claude, a
 
 **[minecraft-ai-companion](https://github.com/lordinek/minecraft-ai-companion)**: a Mineflayer bot you talk to in normal chat. Gemini only turns the sentence into a task list; mining, farming and building a house are plain code. LLM calls have a daily cap, and the right-click menu works without the model at all.
 
-**[chatgpt-vs-gemini-sword-pvp](https://github.com/lordinek/chatgpt-vs-gemini-sword-pvp)**: a Paper plugin that puts ChatGPT and Gemini in a Minecraft sword duel. Every 2.5 seconds both models get the same state (health, distance, time left) and answer with one move as JSON; the plugin turns it into NPC fighting. It runs best-of-3 and best-of-5 series, tracks latency and API cost, and has a free mock mode. You can also fight one of the models yourself. [The video is on my channel.](https://www.youtube.com/watch?v=5Cq4LQryRHQ)
-
-**[marin-kitagawa-mod](https://github.com/lordinek/marin-kitagawa-mod)**: a Claude Code mod that swaps the thinking spinner for an animated pixel-art Marin Kitagawa drawn in the terminal. She blinks, talks while Claude writes, and shows a thought bubble while it thinks. Each terminal cell is a 2x2 pixel block made of quarter-block characters, with the two colors picked per cell to keep the error lowest.
+**[multiplayer-claude](https://github.com/lordinek/multiplayer-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a little mascot in a shared room, sits at a desk while it works, chats with the others, wanders around when idle and can be dressed up, given a pet or thrown across the room. There is no server: the state lives in a GitHub repo and the page runs on GitHub Pages. Fork it, invite a friend, and your Claudes work side by side.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lordinek/marin-kitagawa-mod/main/assets/demo.gif" width="480" alt="Marin Kitagawa mod demo" />
+  <img src="https://raw.githubusercontent.com/lordinek/multiplayer-claude/main/assets/demo.gif" width="640" alt="Multiplayer Claude demo: two Claudes in a 3D office" />
 </p>
 
 ## What's running
