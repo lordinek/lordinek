@@ -36,7 +36,7 @@ The code behind this stays private. A morning report compares every fill with wh
 ## YouTube
 
 <p align="center">
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/bBFGFsmgN1g"><img width="30%" src="https://i.ytimg.com/vi/bBFGFsmgN1g/mqdefault.jpg" alt="Yaptığım Hata Yüzünden Botum Kaçmaya Başladı 😂 #minecraft #yapayzeka #minecraftpvp #shorts" /></a><a href="https://www.youtube.com/shorts/kUCkhdeOB9w"><img width="30%" src="https://i.ytimg.com/vi/kUCkhdeOB9w/mqdefault.jpg" alt="Yapay zekam @cortexW  totemini patlattı 💥  #minecraft #yapayzeka #shorts" /></a><a href="https://www.youtube.com/watch?v=ALLXjX73tFU"><img width="30%" src="https://i.ytimg.com/vi/ALLXjX73tFU/mqdefault.jpg" alt="Minecraft&#39;ta YAPAY ZEKAYI &quot;PVP&quot; Ustası Yaptım!" /></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/UG3sk5x8prU"><img width="30%" src="https://i.ytimg.com/vi/UG3sk5x8prU/mqdefault.jpg" alt="Mobları Seçip SAVAŞTIRDIK 🧟⚔️ #minecraft #minecraftmob #minecraftshorts #shorts" /></a><a href="https://www.youtube.com/shorts/bBFGFsmgN1g"><img width="30%" src="https://i.ytimg.com/vi/bBFGFsmgN1g/mqdefault.jpg" alt="Yaptığım Hata Yüzünden Botum Kaçmaya Başladı 😂 #minecraft #yapayzeka #minecraftpvp #shorts" /></a><a href="https://www.youtube.com/shorts/kUCkhdeOB9w"><img width="30%" src="https://i.ytimg.com/vi/kUCkhdeOB9w/mqdefault.jpg" alt="Yapay zekam @cortexW  totemini patlattı 💥  #minecraft #yapayzeka #shorts" /></a><!-- YOUTUBE:END -->
 </p>
 
 <p align="center"><a href="https://www.youtube.com/@lordinek">youtube.com/@lordinek</a></p>
