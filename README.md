@@ -36,7 +36,7 @@ The code behind this stays private. A morning report compares every fill with wh
 ## YouTube
 
 <p align="center">
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/FtKv2o3GKEI"><img width="30%" src="https://i.ytimg.com/vi/FtKv2o3GKEI/mqdefault.jpg" alt="bay lordinek lütfen biraz sakin olun 😭🙏     #minecraft #shorts  #minecraftmemes" /></a><a href="https://www.youtube.com/shorts/t1VYZ36mYIc"><img width="30%" src="https://i.ytimg.com/vi/t1VYZ36mYIc/mqdefault.jpg" alt="Vr&#39;lı DEV arkadaşım beni YAKALAYABİLİR Mİ?! 😨  #minecraft #minecraftshorts #minecraftvr #shorts" /></a><a href="https://www.youtube.com/shorts/UG3sk5x8prU"><img width="30%" src="https://i.ytimg.com/vi/UG3sk5x8prU/mqdefault.jpg" alt="Mobları Seçip SAVAŞTIRDIK 🧟⚔️ #minecraft #minecraftmob #minecraftshorts #shorts" /></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/t1VYZ36mYIc"><img width="30%" src="https://i.ytimg.com/vi/t1VYZ36mYIc/mqdefault.jpg" alt="Vr&#39;lı DEV arkadaşım beni YAKALAYABİLİR Mİ?! 😨  #minecraft #minecraftshorts #minecraftvr #shorts" /></a><a href="https://www.youtube.com/shorts/UG3sk5x8prU"><img width="30%" src="https://i.ytimg.com/vi/UG3sk5x8prU/mqdefault.jpg" alt="Mobları Seçip SAVAŞTIRDIK 🧟⚔️ #minecraft #minecraftmob #minecraftshorts #shorts" /></a><a href="https://www.youtube.com/shorts/bBFGFsmgN1g"><img width="30%" src="https://i.ytimg.com/vi/bBFGFsmgN1g/mqdefault.jpg" alt="Yaptığım Hata Yüzünden Botum Kaçmaya Başladı 😂 #minecraft #yapayzeka #minecraftpvp #shorts" /></a><!-- YOUTUBE:END -->
 </p>
 
 <p align="center"><a href="https://www.youtube.com/@lordinek">youtube.com/@lordinek</a></p>
