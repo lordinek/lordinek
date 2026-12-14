@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Ali · lordinek, AI & Algorithmic Trading Developer" />
-</p>
+# Ali · lordinek
 
-I'm Ali. I build trading bots and the tools to validate them. They run 24/7 on a Raspberry Pi, and I check them from Telegram.
+AI and algorithmic trading developer.
 
-The other half is LLM tooling: a desktop client for Claude, a shared 3D office for Claude Code agents, and a Minecraft bot that takes orders in Turkish chat. My channel covers that side.
+I build trading bots and the tools to validate them. They run 24/7 on a Raspberry Pi, and I check them from Telegram. The other half is LLM tooling: a desktop client for Claude, a shared 3D office for Claude Code agents, and a Minecraft bot that takes orders in Turkish chat.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,java,electron,linux,raspberrypi" alt="Python, TypeScript, Node.js, Java, Electron, Linux, Raspberry Pi" />
-</p>
+Python, TypeScript, Node.js, Java, Rust, Electron, Linux, Raspberry Pi.
 
 ## Projects
 
@@ -24,18 +20,9 @@ The other half is LLM tooling: a desktop client for Claude, a shared 3D office f
 
 **[mail-guard](https://github.com/lordinek/mail-guard)**: checks every link in new email on VirusTotal. Dangerous mail goes to a Quarantine folder and you get a Telegram alert. One Python file, any IMAP mailbox.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lordinek/multicoder-claude/main/assets/demo.gif" width="640" alt="Multiplayer Claude demo: two Claudes in a 3D office" />
-</p>
-
 ## What's running
 
-<p align="center">
-  <img src="assets/moneyglitch.gif" width="720" alt="Trading dashboard" />
-</p>
-<p align="center"><sub>My trading dashboard with real numbers from the Pi. I renamed the bots and cut the parts that show what they trade.</sub></p>
-
-The code behind this stays private. A morning report compares every fill with what the backtest would have done, and the first 312 trades matched exactly. The same Pi also runs a Telegram bot that can wake my PC, and the Discord bot for my community server.
+The trading code stays private. A morning report compares every fill with what the backtest would have done, and the first 312 trades matched exactly. The same Pi also runs a Telegram bot that can wake my PC, and the Discord bot for my community server.
 
 ## YouTube
 
@@ -44,7 +31,3 @@ The code behind this stays private. A morning report compares every fill with wh
 </p>
 
 <p align="center"><a href="https://www.youtube.com/@lordinek">youtube.com/@lordinek</a></p>
-
-<p align="center">
-  <img src="assets/footer.svg" alt="" />
-</p>
