@@ -2,27 +2,15 @@
 
 AI and algorithmic trading developer.
 
-I build trading bots and the tools to validate them. They run 24/7 on a Raspberry Pi, and I check them from Telegram. The other half is LLM tooling: a desktop client for Claude, a shared 3D office for Claude Code agents, and a Minecraft bot that takes orders in Turkish chat.
+I build AI and algorithmic trading systems.
+
+- Trading bots for stocks and crypto, and the tools that check a backtest before I trust it.
+- AI agents: Claude Code tooling, and bots that take orders in plain chat. Yes, some of it is Minecraft.
+- Small utilities when something annoys me, like a link scanner in Rust.
+
+All of it runs 24/7 on a Raspberry Pi at home and reports to me on Telegram. A morning report compares every fill with what the backtest would have done, and the first 312 trades matched exactly. The trading code is private; the tools are pinned below.
 
 Python, TypeScript, Node.js, Java, Rust, Electron, Linux, Raspberry Pi.
-
-## Projects
-
-**[quant-lab](https://github.com/lordinek/quant-lab)**: the validation scripts I run before trusting a backtest: look-ahead checks, random-entry comparison, parameter sweeps, out-of-sample tests and a prop-firm rule simulator. The strategy in the repo is one that failed. Its backtest looked great because of a stop on the wrong side of entry, and it lost on every market once that was fixed. I left it in as the example.
-
-**[multicoder-claude](https://github.com/lordinek/multicoder-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a mascot in a shared room, sits at a desk while it works and chats with the others. No server: the state lives in a GitHub repo and the page runs on GitHub Pages.
-
-**[mina-desktop](https://github.com/lordinek/mina-desktop)**: an Electron app on the Claude Agent SDK. Claude Code in its own window with a tray icon, a global hotkey, tool-permission prompts and session history.
-
-**[minecraft-ai-companion](https://github.com/lordinek/minecraft-ai-companion)**: a Mineflayer bot you talk to in normal chat. Gemini only turns the sentence into a task list; mining, farming and building are plain code, and LLM calls have a daily cap.
-
-**[desktop-link-scanner](https://github.com/lordinek/desktop-link-scanner)**: a Windows tray app in Rust. Rest the mouse on a link and a small bubble shows what VirusTotal says. One 0.8 MB exe, about 2.7 MB of memory while idle.
-
-**[mail-guard](https://github.com/lordinek/mail-guard)**: checks every link in new email on VirusTotal. Dangerous mail goes to a Quarantine folder and you get a Telegram alert. One Python file, any IMAP mailbox.
-
-## What's running
-
-The trading code stays private. A morning report compares every fill with what the backtest would have done, and the first 312 trades matched exactly. The same Pi also runs a Telegram bot that can wake my PC, and the Discord bot for my community server.
 
 ## YouTube
 
