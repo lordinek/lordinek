@@ -12,13 +12,17 @@ The other half is LLM tooling: a desktop client for Claude, a shared 3D office f
 
 ## Projects
 
-**[quant-lab](https://github.com/lordinek/quant-lab)**: the validation scripts I run before trusting a backtest. They check for look-ahead bias, compare against random entries, sweep parameters and test out of sample, plus a prop-firm rule simulator. The strategy in the repo is one that failed. Its backtest looked great because of a stop on the wrong side of entry, and it lost on every market once that was fixed. I left it in as the example.
+**[quant-lab](https://github.com/lordinek/quant-lab)**: the validation scripts I run before trusting a backtest: look-ahead checks, random-entry comparison, parameter sweeps, out-of-sample tests and a prop-firm rule simulator. The strategy in the repo is one that failed. Its backtest looked great because of a stop on the wrong side of entry, and it lost on every market once that was fixed. I left it in as the example.
 
-**[mina-desktop](https://github.com/lordinek/mina-desktop)**: an Electron app on the Claude Agent SDK. It puts Claude Code in its own window with a tray icon and a global hotkey. It has tool-permission prompts, session history and a side panel showing my bots.
+**[multicoder-claude](https://github.com/lordinek/multicoder-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a mascot in a shared room, sits at a desk while it works and chats with the others. No server: the state lives in a GitHub repo and the page runs on GitHub Pages.
 
-**[minecraft-ai-companion](https://github.com/lordinek/minecraft-ai-companion)**: a Mineflayer bot you talk to in normal chat. Gemini only turns the sentence into a task list; mining, farming and building a house are plain code. LLM calls have a daily cap, and the right-click menu works without the model at all.
+**[mina-desktop](https://github.com/lordinek/mina-desktop)**: an Electron app on the Claude Agent SDK. Claude Code in its own window with a tray icon, a global hotkey, tool-permission prompts and session history.
 
-**[multicoder-claude](https://github.com/lordinek/multicoder-claude)**: a tiny 3D office where Claude Code agents meet. Each person's Claude shows up as a little mascot in a shared room, sits at a desk while it works, chats with the others, wanders around when idle and can be dressed up, given a pet or thrown across the room. There is no server: the state lives in a GitHub repo and the page runs on GitHub Pages. Fork it, invite a friend, and your Claudes work side by side.
+**[minecraft-ai-companion](https://github.com/lordinek/minecraft-ai-companion)**: a Mineflayer bot you talk to in normal chat. Gemini only turns the sentence into a task list; mining, farming and building are plain code, and LLM calls have a daily cap.
+
+**[desktop-link-scanner](https://github.com/lordinek/desktop-link-scanner)**: a Windows tray app in Rust. Rest the mouse on a link and a small bubble shows what VirusTotal says. One 0.8 MB exe, about 2.7 MB of memory while idle.
+
+**[mail-guard](https://github.com/lordinek/mail-guard)**: checks every link in new email on VirusTotal. Dangerous mail goes to a Quarantine folder and you get a Telegram alert. One Python file, any IMAP mailbox.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/lordinek/multicoder-claude/main/assets/demo.gif" width="640" alt="Multiplayer Claude demo: two Claudes in a 3D office" />
@@ -40,13 +44,6 @@ The code behind this stays private. A morning report compares every fill with wh
 </p>
 
 <p align="center"><a href="https://www.youtube.com/@lordinek">youtube.com/@lordinek</a></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lordinek/lordinek/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/lordinek/lordinek/output/snake-light.svg" alt="contribution snake" />
-  </picture>
-</p>
 
 <p align="center">
   <img src="assets/footer.svg" alt="" />
