@@ -11,7 +11,7 @@
   <samp>
     Everything runs on a small local machine (a Raspberry Pi), managed by Mina, my AI assistant.<br>
     She runs my bots, wakes my PC and reports to me on Telegram.<br>
-    Soon she'll control the weather in my room too. (It's an air purifier.)
+    She even controls the weather in my room :) (It's an air purifier.)
   </samp>
 </p>
 
